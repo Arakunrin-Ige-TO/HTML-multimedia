@@ -1,0 +1,16 @@
+HTML SYNTAX
+Opening tag- The tag that comes first
+Content- This stays in between the O.T and C.T.
+Closing tag- The tag that ends a content
+
+Semantic tag- tags that are meaningful both to the computer and human reading the tag... eg. <Header> </Header>,
+ <Footer> </Footer>, <main> </main> & <section> </section>
+
+MultiMedia
+Audio,(add control for fastforward..and other features)
+
+Attributes:Gives characteristics to elements
+
+
+VERSION CONTROL SYSTEM
+     git bash                    
